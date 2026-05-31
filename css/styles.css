@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* SKIP LINK */
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 20px;
+  background: #111;
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  left: 20px;
+}
+
+/* NAV FIJA */
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #0d5e27;
+  color: white;
+  padding: 15px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  z-index: 999;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* HOVER */
+
+nav a:hover {
+  background: white;
+  color: #0d5e27;
+  transform: translateY(-3px);
+}
+
+main {
+  margin-top: 100px;
+  padding: 30px;
+}
+
+/* HERO */
+
+.hero {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.hero img {
+  width: 500px;
+  max-width: 100%;
+}
+
+/* GRID */
+
+.equipos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* GALERIA */
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* BOX MODEL EN IMÁGENES */
+
+img {
+  width: 100%;
+  border: 4px solid #0d5e27;
+  padding: 5px;
+  border-radius: 15px;
+  background: white;
+  transition: 0.4s;
+  align-self: center;
+}
+
+/* HOVER INTERESANTE */
+
+img:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* NTH-CHILD */
+
+.galeria img:nth-child(odd) {
+  border-radius: 40px;
+}
+
+.galeria img:nth-child(even) {
+  border-radius: 5px;
+}
+
+.galeria img:nth-child(3) {
+  border-color: gold;
+}
+
+.galeria img:nth-child(5) {
+  border-color: crimson;
+}
+
+.contenido {
+  margin-top: 40px;
+}
+
+.contenido img {
+  margin-top: 20px;
+  max-width: 600px;
+}
